@@ -30,7 +30,7 @@ PRIVACY = "https://asilarslan.com/OrbitGrid/privacy.html"
 MIN_RATINGS = 10
 INDEXNOW_KEY = "7b4e2a9d1c6f3e8a5b0d2c7f9e1a4b63"
 TODAY = datetime.date.today().isoformat()
-LANGS = ["en", "tr"]
+LANGS = ["en", "tr", "de", "es", "fr", "pt", "it", "ja"]
 esc = html.escape
 
 
@@ -103,8 +103,12 @@ def pg(lang, key):
     return BY[lang].get(key) or BY["en"][key]
 
 
+def sl(lang):  # screenshot language: the app UI exists in English and Turkish only
+    return lang if lang in ("en", "tr") else "en"
+
+
 def page_img(p):
-    return f'{p["lang"]}-{p.get("shot") or "1_live"}'
+    return f'{sl(p["lang"])}-{p.get("shot") or "1_live"}'
 
 
 def ucards(lang, keys):
@@ -255,11 +259,11 @@ def app_ld(app, lang):
             "url": SITE + home_path(lang), "downloadUrl": f"https://play.google.com/store/apps/details?id={PKG}",
             "installUrl": f"https://play.google.com/store/apps/details?id={PKG}",
             "image": f"{SITE}/assets/img/icon-512.png",
-            "screenshot": [f"{SITE}/assets/img/{lang}-{n}.webp" for n in SHOTS],
+            "screenshot": [f"{SITE}/assets/img/{sl(lang)}-{n}.webp" for n in SHOTS],
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
 
 
-QR_TXT = {"en": "Scan with your Android phone to open Google Play", "tr": "Android telefonunuzla tarayın, Google Play açılsın"}
+QR_TXT = {"en": "Scan with your Android phone to open Google Play", "tr": "Android telefonunuzla tarayın, Google Play açılsın", "de": "Mit dem Android-Handy scannen, um Google Play zu öffnen", "es": "Escanea con tu Android para abrir Google Play", "fr": "Scannez avec votre Android pour ouvrir Google Play", "pt": "Escaneie com seu Android para abrir o Google Play", "it": "Inquadra con il tuo Android per aprire Google Play", "ja": "Androidスマホでスキャンして Google Play を開く"}
 SHOTS = ["1_live", "2_heatmap", "3_cities", "4_dashboard", "5_timeline"]
 
 
@@ -268,7 +272,7 @@ SHOTS = ["1_live", "2_heatmap", "3_cities", "4_dashboard", "5_timeline"]
 def build_home(lang, app):
     t = HOME[lang]
     feats = "".join(f'<div class="card"><h3>{esc(a)}</h3><p>{esc(b)}</p></div>' for a, b in t["features"])
-    shots = "".join(f'<img src="/assets/img/{lang}-{n}.webp" alt="{esc(a)}" width="540" height="960" loading="lazy">'
+    shots = "".join(f'<img src="/assets/img/{sl(lang)}-{n}.webp" alt="{esc(a)}" width="540" height="960" loading="lazy">'
                     for n, a in zip(SHOTS, t["shots_alt"]))
     free = "".join(f'<div class="card"><h3>{esc(a)}</h3><p>{esc(b)}</p></div>' for a, b in t["free"])
     alts = {l: home_path(l) for l in LANGS}
@@ -285,8 +289,8 @@ def build_home(lang, app):
 {qr(t.get('qr') or QR_TXT[lang])}
 </div>
 <div class="media"><div class="sat-hero">
-<img class="s2" src="/assets/img/{lang}-2_heatmap.webp" alt="{esc(t['shots_alt'][1])}" width="540" height="960" fetchpriority="high">
-<img class="s1" src="/assets/img/{lang}-1_live.webp" alt="{esc(t['shots_alt'][0])}" width="540" height="960" fetchpriority="high">
+<img class="s2" src="/assets/img/{sl(lang)}-2_heatmap.webp" alt="{esc(t['shots_alt'][1])}" width="540" height="960" fetchpriority="high">
+<img class="s1" src="/assets/img/{sl(lang)}-1_live.webp" alt="{esc(t['shots_alt'][0])}" width="540" height="960" fetchpriority="high">
 </div></div>
 </div></section>
 
@@ -328,7 +332,7 @@ def build_home(lang, app):
                "url": SITE + home_path(lang), "inLanguage": lang}]
     write("index.html" if lang == "en" else f"{lang}/index.html",
           page(lang, t["title"], t["desc"], home_path(lang), body, alternates=alts, jsonld=jsonld,
-               preload=f'<link rel="preload" as="image" href="/assets/img/{lang}-1_live.webp" fetchpriority="high">'))
+               preload=f'<link rel="preload" as="image" href="/assets/img/{sl(lang)}-1_live.webp" fetchpriority="high">'))
 
 
 def article_page(lang, *, path, title, desc, h1, intro, top, body_html, faq, alts, trail, related_html="",
