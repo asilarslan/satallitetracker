@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://satallitetracker.com/sitemap.xml
