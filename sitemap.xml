@@ -2,676 +2,1001 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://satallitetracker.com/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/orbit-calculator/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/orbit-calculator/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/yorunge-hesaplayici/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/orbit-rechner/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/calculadora-de-orbitas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/orbit-calculator/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/yorunge-hesaplayici/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/orbit-calculator/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/yorunge-hesaplayici/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/orbit-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/calculadora-de-orbitas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/orbit-calculator/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/orbit-rechner/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/orbit-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/yorunge-hesaplayici/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/orbit-rechner/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/calculadora-de-orbitas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/orbit-calculator/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/calculadora-de-orbitas/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/orbit-calculator/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/yorunge-hesaplayici/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/orbit-rechner/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/calculadora-de-orbitas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/orbit-calculator/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellite-spotting-checklist/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellite-spotting-checklist/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydu-gozlem-listesi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten-beobachten-checkliste/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/lista-para-ver-satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellite-spotting-checklist/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydu-gozlem-listesi/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellite-spotting-checklist/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydu-gozlem-listesi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten-beobachten-checkliste/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/lista-para-ver-satelites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellite-spotting-checklist/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten-beobachten-checkliste/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellite-spotting-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydu-gozlem-listesi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten-beobachten-checkliste/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/lista-para-ver-satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellite-spotting-checklist/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/lista-para-ver-satelites/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellite-spotting-checklist/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydu-gozlem-listesi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten-beobachten-checkliste/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/lista-para-ver-satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellite-spotting-checklist/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/guides/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/rehber/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/ratgeber/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/guias/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/iss/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/iss/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/iss/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/iss/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/iss/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/iss/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/starlink/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/starlink/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/starlink/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/starlink/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/starlink/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/starlink/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/hubble/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/hubble/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/hubble/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/hubble/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/hubble/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/hubble/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/tiangong/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/tiangong/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/tiangong/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/tiangong/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/tiangong/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/tiangong/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/gps/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/gps/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/gps/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/gps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/gps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/gps/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/iridium/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/iridium/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/iridium/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/iridium/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/iridium/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/iridium/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/oneweb/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/oneweb/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/oneweb/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/oneweb/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/oneweb/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/oneweb/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/noaa-weather/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/noaa-weather/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/noaa-hava-durumu-uydulari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/noaa-wettersatelliten/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/satelites-meteorologicos-noaa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/noaa-weather/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/sentinel/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/sentinel/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/sentinel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/sentinel/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/sentinel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/sentinel/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/landsat/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/landsat/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/landsat/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/landsat/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/landsat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/landsat/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/satellites/turksat-gokturk/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/turksat-gokturk/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/turksat-gokturk-imece/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/turksat-gokturk-imece/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/satelites-turcos-turksat-gokturk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/turksat-gokturk/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/guides/see-satellites-tonight/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/see-satellites-tonight/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/bu-gece-uydu-nasil-gorulur/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-sehen-heute-nacht/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/ver-satelites-esta-noche/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/see-satellites-tonight/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/guides/starlink-train/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/starlink-train/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/starlink-treni/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/starlink-zug/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/tren-de-starlink/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/starlink-train/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/guides/leo-meo-geo/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/leo-meo-geo/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/leo-meo-geo-yorungeler/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/leo-meo-geo-umlaufbahnen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/orbitas-leo-meo-geo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/leo-meo-geo/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/guides/tle-and-sgp4/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/tle-and-sgp4/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/tle-nedir-sgp4/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/tle-sgp4-erklaert/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/que-es-tle-sgp4/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/tle-and-sgp4/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/guides/satellite-pass-prediction/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/satellite-pass-prediction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uydu-gecis-tahmini/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-ueberflug-vorhersage/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/prediccion-de-pasos-de-satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/satellite-pass-prediction/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/guides/ground-track-vs-footprint/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/ground-track-vs-footprint/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/yer-izi-ve-kapsama-alani/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/bodenspur-und-footprint/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/traza-terrestre-y-huella/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/ground-track-vs-footprint/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/guides/satellite-coverage-heatmap/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/satellite-coverage-heatmap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uydu-kapsama-isi-haritasi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-abdeckung-heatmap/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/mapa-de-calor-de-cobertura-satelital/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/satellite-coverage-heatmap/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/guides/space-debris/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/space-debris/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uzay-copu/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/weltraumschrott/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/basura-espacial/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/space-debris/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/guides/best-satellite-tracker-apps/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/best-satellite-tracker-apps/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/en-iyi-uydu-takip-uygulamalari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/beste-satelliten-tracker-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/mejores-apps-rastreador-de-satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/best-satellite-tracker-apps/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/iss/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/iss/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/iss/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/iss/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/iss/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/iss/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/starlink/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/starlink/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/starlink/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/starlink/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/starlink/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/starlink/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/hubble/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/hubble/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/hubble/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/hubble/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/hubble/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/hubble/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/tiangong/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/tiangong/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/tiangong/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/tiangong/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/tiangong/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/tiangong/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/gps/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/gps/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/gps/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/gps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/gps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/gps/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/iridium/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/iridium/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/iridium/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/iridium/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/iridium/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/iridium/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/oneweb/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/oneweb/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/oneweb/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/oneweb/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/oneweb/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/oneweb/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/noaa-hava-durumu-uydulari/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/noaa-weather/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/noaa-hava-durumu-uydulari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/noaa-wettersatelliten/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/satelites-meteorologicos-noaa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/noaa-weather/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/sentinel/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/sentinel/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/sentinel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/sentinel/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/sentinel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/sentinel/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/landsat/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/landsat/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/landsat/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/landsat/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/landsat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/landsat/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/uydular/turksat-gokturk-imece/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/turksat-gokturk/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/turksat-gokturk-imece/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/turksat-gokturk-imece/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/satelites-turcos-turksat-gokturk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/turksat-gokturk/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/rehber/bu-gece-uydu-nasil-gorulur/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/see-satellites-tonight/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/bu-gece-uydu-nasil-gorulur/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-sehen-heute-nacht/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/ver-satelites-esta-noche/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/see-satellites-tonight/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/rehber/starlink-treni/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/starlink-train/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/starlink-treni/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/starlink-zug/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/tren-de-starlink/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/starlink-train/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/rehber/leo-meo-geo-yorungeler/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/leo-meo-geo/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/leo-meo-geo-yorungeler/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/leo-meo-geo-umlaufbahnen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/orbitas-leo-meo-geo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/leo-meo-geo/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/rehber/tle-nedir-sgp4/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/tle-and-sgp4/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/tle-nedir-sgp4/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/tle-sgp4-erklaert/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/que-es-tle-sgp4/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/tle-and-sgp4/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/rehber/uydu-gecis-tahmini/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/satellite-pass-prediction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uydu-gecis-tahmini/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-ueberflug-vorhersage/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/prediccion-de-pasos-de-satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/satellite-pass-prediction/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/rehber/yer-izi-ve-kapsama-alani/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/ground-track-vs-footprint/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/yer-izi-ve-kapsama-alani/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/bodenspur-und-footprint/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/traza-terrestre-y-huella/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/ground-track-vs-footprint/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/rehber/uydu-kapsama-isi-haritasi/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/satellite-coverage-heatmap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uydu-kapsama-isi-haritasi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-abdeckung-heatmap/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/mapa-de-calor-de-cobertura-satelital/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/satellite-coverage-heatmap/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/rehber/uzay-copu/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/space-debris/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uzay-copu/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/weltraumschrott/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/basura-espacial/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/space-debris/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/tr/rehber/en-iyi-uydu-takip-uygulamalari/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/best-satellite-tracker-apps/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/en-iyi-uydu-takip-uygulamalari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/beste-satelliten-tracker-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/mejores-apps-rastreador-de-satelites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/best-satellite-tracker-apps/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/iss/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/iss/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/iss/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/iss/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/iss/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/iss/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/starlink/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/starlink/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/starlink/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/starlink/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/starlink/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/starlink/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/hubble/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/hubble/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/hubble/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/hubble/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/hubble/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/hubble/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/tiangong/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/tiangong/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/tiangong/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/tiangong/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/tiangong/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/tiangong/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/gps/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/gps/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/gps/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/gps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/gps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/gps/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/iridium/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/iridium/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/iridium/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/iridium/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/iridium/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/iridium/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/oneweb/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/oneweb/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/oneweb/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/oneweb/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/oneweb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/oneweb/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/noaa-wettersatelliten/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/noaa-weather/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/noaa-hava-durumu-uydulari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/noaa-wettersatelliten/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/satelites-meteorologicos-noaa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/noaa-weather/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/sentinel/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/sentinel/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/sentinel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/sentinel/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/sentinel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/sentinel/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/landsat/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/landsat/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/landsat/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/landsat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/landsat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/landsat/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/satelliten/turksat-gokturk-imece/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/turksat-gokturk/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/turksat-gokturk-imece/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/turksat-gokturk-imece/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/satelites-turcos-turksat-gokturk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/turksat-gokturk/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/ratgeber/satelliten-sehen-heute-nacht/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/see-satellites-tonight/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/bu-gece-uydu-nasil-gorulur/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-sehen-heute-nacht/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/ver-satelites-esta-noche/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/see-satellites-tonight/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/ratgeber/starlink-zug/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/starlink-train/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/starlink-treni/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/starlink-zug/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/tren-de-starlink/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/starlink-train/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/ratgeber/leo-meo-geo-umlaufbahnen/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/leo-meo-geo/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/leo-meo-geo-yorungeler/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/leo-meo-geo-umlaufbahnen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/orbitas-leo-meo-geo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/leo-meo-geo/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/ratgeber/tle-sgp4-erklaert/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/tle-and-sgp4/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/tle-nedir-sgp4/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/tle-sgp4-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/que-es-tle-sgp4/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/tle-and-sgp4/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/ratgeber/satelliten-ueberflug-vorhersage/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/satellite-pass-prediction/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uydu-gecis-tahmini/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-ueberflug-vorhersage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/prediccion-de-pasos-de-satelites/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/satellite-pass-prediction/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/ratgeber/bodenspur-und-footprint/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/ground-track-vs-footprint/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/yer-izi-ve-kapsama-alani/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/bodenspur-und-footprint/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/traza-terrestre-y-huella/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/ground-track-vs-footprint/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/ratgeber/satelliten-abdeckung-heatmap/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/satellite-coverage-heatmap/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uydu-kapsama-isi-haritasi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-abdeckung-heatmap/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/mapa-de-calor-de-cobertura-satelital/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/satellite-coverage-heatmap/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/ratgeber/weltraumschrott/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/space-debris/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uzay-copu/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/weltraumschrott/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/basura-espacial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/space-debris/"/>
+  </url>
+  <url>
+    <loc>https://satallitetracker.com/de/ratgeber/beste-satelliten-tracker-apps/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/best-satellite-tracker-apps/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/en-iyi-uydu-takip-uygulamalari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/beste-satelliten-tracker-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/mejores-apps-rastreador-de-satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/best-satellite-tracker-apps/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/iss/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/iss/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/iss/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/iss/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/iss/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/iss/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/starlink/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/starlink/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/starlink/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/starlink/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/starlink/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/starlink/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/hubble/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/hubble/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/hubble/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/hubble/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/hubble/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/hubble/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/tiangong/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/tiangong/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/tiangong/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/tiangong/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/tiangong/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/tiangong/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/gps/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/gps/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/gps/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/gps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/gps/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/gps/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/iridium/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/iridium/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/iridium/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/iridium/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/iridium/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/iridium/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/oneweb/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/oneweb/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/oneweb/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/oneweb/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/oneweb/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/oneweb/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/satelites-meteorologicos-noaa/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/noaa-weather/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/noaa-hava-durumu-uydulari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/noaa-wettersatelliten/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/satelites-meteorologicos-noaa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/noaa-weather/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/sentinel/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/sentinel/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/sentinel/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/sentinel/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/sentinel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/sentinel/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/landsat/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/landsat/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/landsat/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/landsat/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/landsat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/landsat/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/satelites/satelites-turcos-turksat-gokturk/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/satellites/turksat-gokturk/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/uydular/turksat-gokturk-imece/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/satelliten/turksat-gokturk-imece/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/satelites/satelites-turcos-turksat-gokturk/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/satellites/turksat-gokturk/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/guias/ver-satelites-esta-noche/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/see-satellites-tonight/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/bu-gece-uydu-nasil-gorulur/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-sehen-heute-nacht/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/ver-satelites-esta-noche/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/see-satellites-tonight/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/guias/tren-de-starlink/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/starlink-train/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/starlink-treni/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/starlink-zug/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/tren-de-starlink/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/starlink-train/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/guias/orbitas-leo-meo-geo/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/leo-meo-geo/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/leo-meo-geo-yorungeler/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/leo-meo-geo-umlaufbahnen/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/orbitas-leo-meo-geo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/leo-meo-geo/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/guias/que-es-tle-sgp4/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/tle-and-sgp4/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/tle-nedir-sgp4/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/tle-sgp4-erklaert/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/que-es-tle-sgp4/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/tle-and-sgp4/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/guias/prediccion-de-pasos-de-satelites/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/satellite-pass-prediction/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uydu-gecis-tahmini/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-ueberflug-vorhersage/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/prediccion-de-pasos-de-satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/satellite-pass-prediction/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/guias/traza-terrestre-y-huella/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/ground-track-vs-footprint/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/yer-izi-ve-kapsama-alani/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/bodenspur-und-footprint/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/traza-terrestre-y-huella/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/ground-track-vs-footprint/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/guias/mapa-de-calor-de-cobertura-satelital/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/satellite-coverage-heatmap/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uydu-kapsama-isi-haritasi/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/satelliten-abdeckung-heatmap/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/mapa-de-calor-de-cobertura-satelital/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/satellite-coverage-heatmap/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/guias/basura-espacial/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/space-debris/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/uzay-copu/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/weltraumschrott/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/basura-espacial/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/space-debris/"/>
   </url>
   <url>
     <loc>https://satallitetracker.com/es/guias/mejores-apps-rastreador-de-satelites/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://satallitetracker.com/guides/best-satellite-tracker-apps/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://satallitetracker.com/tr/rehber/en-iyi-uydu-takip-uygulamalari/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://satallitetracker.com/de/ratgeber/beste-satelliten-tracker-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://satallitetracker.com/es/guias/mejores-apps-rastreador-de-satelites/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://satallitetracker.com/guides/best-satellite-tracker-apps/"/>
   </url>

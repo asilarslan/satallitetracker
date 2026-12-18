@@ -5,8 +5,8 @@ HOME = dict(
     name="Deutsch", locale="de_DE",
     hubs=dict(k1="/de/satelliten/", k2="/de/ratgeber/", t1="/de/orbit-rechner/", t2="/de/satelliten-beobachten-checkliste/"),
     title="Satelliten Tracker: Live-Karte, ISS & Starlink sehen | OrbitGrid",
-    desc=("Verfolge ISS, Starlink, GPS und Tausende Satelliten live auf der Karte mit echten CelesTrak-Bahndaten "
-          "und sieh, wann sie über deine Region ziehen. Kostenlose Android-App plus Orbit-Rechner."),
+    desc=("Verfolge ISS, Starlink, GPS und Tausende Satelliten live mit echten CelesTrak-Daten und sieh, "
+          "wann sie über deine Region ziehen. Kostenlose Android-App."),
     nav=dict(k1="Satelliten", k2="Ratgeber", t1="Orbit-Rechner", get="App holen"),
     eyebrow="Satelliten-Tracker für Android",
     h1="Satelliten live verfolgen. Jeden Überflug über deiner Region sehen.",

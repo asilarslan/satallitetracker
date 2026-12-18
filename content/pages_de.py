@@ -45,7 +45,7 @@ PAGES.append(dict(
 PAGES.append(dict(
     key="starlink", kind="k1", lang="de", path="/de/satelliten/starlink/",
     title="Starlink Satelliten sehen heute: Orbit, Tracking & Sichtbarkeit",
-    desc="So funktioniert die Starlink-Konstellation von SpaceX: Bahnhöhen, Schalen und Inklinationen, warum du nach Starts Starlink-Züge siehst und wie du sie live verfolgst.",
+    desc="So funktioniert Starlink von SpaceX: Bahnhöhen, Schalen und Inklinationen, warum du nach Starts Starlink-Züge siehst und wie du sie live verfolgst.",
     h1="Starlink-Satelliten: Umlaufbahnen, Tracking und wie du sie siehst",
     intro="Starlink ist die Breitband-Konstellation von SpaceX aus Tausenden kleinen Satelliten im niedrigen Erdorbit. Es ist die größte Satellitenflotte aller Zeiten, und frisch gestartete Gruppen sind oft als Lichterkette am Himmel zu sehen.",
     facts=[("Orbit", "LEO, meist etwa 480–570 km"), ("Umlaufzeit", "etwa 94–96 Min."), ("Inklinationen", "etwa 43°, 53°, 70°, 97,6°"),
@@ -168,7 +168,7 @@ PAGES.append(dict(
 PAGES.append(dict(
     key="gps", kind="k1", lang="de", path="/de/satelliten/gps/",
     title="GPS-Satelliten: Umlaufbahn, Höhe & wie das System funktioniert",
-    desc="Wie GPS-Satelliten in etwa 20.200 km im mittleren Erdorbit kreisen, warum es sechs Bahnebenen gibt, wie Empfänger sie nutzen und wie GPS im Vergleich zu Galileo dasteht.",
+    desc="Wie GPS-Satelliten in etwa 20.200 km im mittleren Erdorbit kreisen, warum es sechs Bahnebenen gibt, wie Empfänger sie nutzen und GPS vs. Galileo.",
     h1="GPS-Satelliten: Umlaufbahnen und Funktionsweise",
     intro="GPS-Satelliten fliegen viel höher als ISS oder Starlink, im mittleren Erdorbit in etwa 20.200 km Höhe. Eine Konstellation von rund 30 Satelliten erlaubt jedem Empfänger auf der Erde, seine Position aus Zeitsignalen zu bestimmen.",
     facts=[("Orbit", "MEO, etwa 20.200 km"), ("Umlaufzeit", "etwa 11 Std. 58 Min. (halber Sterntag)"), ("Inklination", "etwa 55°"),
@@ -209,7 +209,7 @@ PAGES.append(dict(
 PAGES.append(dict(
     key="iridium", kind="k1", lang="de", path="/de/satelliten/iridium/",
     title="Iridium-Satelliten: Orbit, Konstellation & Iridium-Flares",
-    desc="Wie die Iridium-Konstellation mit 66 Satelliten auf polaren Bahnen die ganze Erde abdeckt, was aus den Iridium-Flares wurde und wie du Iridium NEXT live verfolgst.",
+    desc="Wie 66 Iridium-Satelliten auf polaren Bahnen die ganze Erde abdecken, was aus den Iridium-Flares wurde und wie du Iridium NEXT live verfolgst.",
     h1="Iridium-Satelliten: die polare Konstellation",
     intro="Iridium betreibt 66 aktive Satelliten auf nahezu polaren Bahnen in etwa 780 km Höhe und bietet Telefon- und Datendienste auf dem ganzen Planeten, auch an den Polen und auf den Ozeanen. Früher war Iridium für helle „Iridium-Flares“ berühmt.",
     facts=[("Orbit", "LEO, etwa 780 km"), ("Umlaufzeit", "etwa 100 Min."), ("Inklination", "etwa 86,4°"),
@@ -290,7 +290,7 @@ PAGES.append(dict(
 PAGES.append(dict(
     key="noaa-weather", kind="k1", lang="de", path="/de/satelliten/noaa-wettersatelliten/",
     title="NOAA-Wettersatelliten: JPSS, NOAA-20 & NOAA-21 im Orbit",
-    desc="Wie die polumlaufenden Wettersatelliten der NOAA (Suomi NPP, NOAA-20, NOAA-21 und ältere POES) im sonnensynchronen Orbit arbeiten und wie du ihre Überflüge verfolgst.",
+    desc="Wie die polaren NOAA-Wettersatelliten (Suomi NPP, NOAA-20, NOAA-21, ältere POES) im sonnensynchronen Orbit arbeiten und wie du ihre Überflüge verfolgst.",
     h1="Polare NOAA-Wettersatelliten: JPSS und POES",
     intro="Die polumlaufenden Wettersatelliten der NOAA umkreisen die Erde von Pol zu Pol in etwa 830 km Höhe und erfassen den ganzen Planeten zweimal am Tag. Ihre Daten speisen die numerischen Wettermodelle hinter der täglichen Vorhersage.",
     facts=[("Orbit", "sonnensynchroner LEO, etwa 830 km"), ("Umlaufzeit", "etwa 101 Min."), ("Inklination", "etwa 98,7°"),
@@ -515,7 +515,7 @@ PAGES.append(dict(
 PAGES.append(dict(
     key="starlink-train", kind="k2", lang="de", path="/de/ratgeber/starlink-zug/",
     title="Starlink-Zug: Was er ist & wie du ihn heute Nacht siehst",
-    desc="Was der Starlink-Zug am Himmel ist, warum er nur nach Starts erscheint, wie lange er sichtbar bleibt und wie du vorhersagst, wann du heute einen Starlink-Zug siehst.",
+    desc="Was der Starlink-Zug am Himmel ist, warum er nur nach Starts erscheint, wie lange er sichtbar bleibt und wann du heute einen Starlink-Zug siehst.",
     h1="Der Starlink-Zug: was er ist und wie du ihn siehst",
     intro="Eine Kette heller Punkte, die im Gänsemarsch über den Himmel zieht, ist fast immer eine frisch gestartete Gruppe von Starlink-Satelliten. Der „Zug“ hält nur wenige Tage – das Timing ist alles.",
     facts=[],
@@ -554,7 +554,7 @@ PAGES.append(dict(
 PAGES.append(dict(
     key="leo-meo-geo", kind="k2", lang="de", path="/de/ratgeber/leo-meo-geo-umlaufbahnen/",
     title="LEO, MEO und GEO: Satelliten-Umlaufbahnen einfach erklärt",
-    desc="LEO, MEO und GEO erklärt: Höhen, Umlaufzeiten, Geschwindigkeiten, Signalverzögerung und typische Nutzung, dazu sonnensynchrone, polare und stark elliptische Bahnen.",
+    desc="LEO, MEO und GEO erklärt: Höhen, Umlaufzeiten, Tempo, Signalverzögerung und Nutzung, dazu sonnensynchrone, polare und stark elliptische Bahnen.",
     h1="LEO, MEO und GEO: die wichtigsten Arten von Umlaufbahnen",
     intro="Satelliten werden danach eingeteilt, wie hoch sie fliegen – und die Höhe bestimmt fast alles andere: wie lange ein Umlauf dauert, wie schnell der Satellit ist, wie viel von der Erde er sieht und wie lange Signale brauchen.",
     facts=[],
@@ -645,7 +645,7 @@ PAGES.append(dict(
 PAGES.append(dict(
     key="satellite-pass-prediction", kind="k2", lang="de", path="/de/ratgeber/satelliten-ueberflug-vorhersage/",
     title="Satelliten-Überflüge vorhersagen: So liest du die Prognose",
-    desc="So funktionieren Überflugvorhersagen für Satelliten: Auf- und Untergang, Azimut, maximale Höhe, Entfernung und Sichtbarkeit, warum sich Prognosen ändern und Tipps.",
+    desc="So funktionieren Überflugvorhersagen: Auf- und Untergang, Azimut, maximale Höhe, Entfernung und Sichtbarkeit, warum sich Prognosen ändern und Tipps.",
     h1="Satelliten-Überflugvorhersagen erklärt",
     intro="Eine Überflugvorhersage sagt dir, wann ein Satellit über deinem Horizont aufgeht, wo er am höchsten steht und wann er untergeht. Sie richtig zu lesen entscheidet, ob du die ISS siehst oder in die falsche Himmelsecke starrst.",
     facts=[],
@@ -691,4 +691,187 @@ PAGES.append(dict(
          ("Wie weit im Voraus sind Vorhersagen verlässlich?", "Für die Beobachtung mit bloßem Auge reichen meist einige Tage; aktualisiere kurz vorher, besonders bei der ISS."),
          ("Was ist eine Elevationsmaske?", "Eine Mindesthöhe, etwa 10°, unter der das Tool den Satelliten ignoriert, weil Gelände oder Gebäude ihn meist verdecken.")],
     related=["see-satellites-tonight", "tle-and-sgp4", "iss", "ground-track-vs-footprint"],
+))
+
+PAGES.append(dict(
+    key="ground-track-vs-footprint", kind="k2", lang="de", path="/de/ratgeber/bodenspur-und-footprint/",
+    title="Bodenspur vs. Footprint: Begriffe der Satellitenkarte erklärt",
+    desc="Bodenspur, Footprint und Schwadbreite: was die Kartenbegriffe bedeuten, warum die Spur pro Umlauf nach Westen wandert und wie der Footprint wächst.",
+    h1="Bodenspur, Footprint und Schwadbreite",
+    intro="Satellitenkarten zeigen Linien und Kreise, die man leicht falsch liest. Die Bodenspur zeigt, wo ein Satellit senkrecht oben steht, der Footprint, wo er über dem Horizont ist, und die Schwadbreite, was ein Instrument tatsächlich sieht.",
+    facts=[],
+    shot="1_live",
+    body="""<h2>Bodenspur</h2>
+<p>Die Bodenspur ist der Weg, den der Punkt direkt unter dem Satelliten – der Subsatellitenpunkt – auf der Erdoberfläche zieht. Auf einer flachen Karte erscheint eine Kreisbahn meist als sinusartige Welle zwischen den Breiten, die ihrer Inklination entsprechen: bis 51,6° Nord und Süd bei der ISS, bis nahe an die Pole bei polumlaufenden Satelliten.</p>
+<h3>Warum Spuren nach Westen wandern</h3>
+<p>Während der Satellit einen Umlauf schafft, dreht sich die Erde unter ihm um etwa 0,25 Längengrade pro Minute weiter. Bei der ISS mit rund 92–93 Minuten Umlaufzeit kreuzt die nächste Spur den Äquator etwa 23° weiter westlich. Im Laufe eines Tages weben die Spuren ein Netz, das alle Längengrade zwischen ihren Breitengrenzen abdeckt.</p>
+<h3>Sich wiederholende Spuren</h3>
+<p>Manche Bahnen sind so ausgelegt, dass sich die Spuren exakt wiederholen. Landsat 8 und 9 wiederholen sich alle 16 Tage; GPS-Satelliten, die die Erde zweimal pro Sterntag umrunden, ziehen fast jeden Tag dieselbe Spur. Die Bodenspur eines geostationären Satelliten ist nur ein Punkt auf dem Äquator.</p>
+<h2>Footprint (Sichtbarkeitskreis)</h2>
+<p>Der Footprint ist die Fläche am Boden, von der aus der Satellit über dem Horizont steht oder über einer gewählten Mindesthöhe. Er ist ungefähr ein Kreis um den Subsatellitenpunkt, und seine Größe hängt von der Höhe ab.</p>
+<div class="table-scroll"><table>
+<tr><th>Satellit</th><th>Höhe</th><th>Footprint-Radius bei 0° Höhenwinkel</th><th>bei 10° Höhenwinkel</th></tr>
+<tr><td>ISS</td><td>etwa 420 km</td><td>etwa 2.250 km</td><td>etwa 1.400 km</td></tr>
+<tr><td>Starlink (typisch)</td><td>etwa 550 km</td><td>etwa 2.550 km</td><td>etwa 1.700 km</td></tr>
+<tr><td>Iridium</td><td>etwa 780 km</td><td>etwa 3.000 km</td><td>etwa 2.100 km</td></tr>
+<tr><td>GEO</td><td>35.786 km</td><td>etwa 9.000 km (etwa 42 % der Erde)</td><td>etwas kleiner</td></tr>
+</table></div>
+<p>Die Werte sind Näherungen für eine kugelförmige Erde. Ein Kommunikationssystem nutzt eine eigene Mindesthöhe (Starlink-Terminals etwa arbeiten erst oberhalb eines bestimmten Winkels gut), sein praktischer Footprint ist also kleiner als der Horizontkreis.</p>
+<h2>Schwadbreite</h2>
+<p>Ein Bild- oder Radarinstrument sieht nur einen Streifen entlang der Bodenspur, die Schwadbreite. Sie ist viel schmaler als der Footprint: etwa 185 km bei Landsat, etwa 290 km bei Sentinel-2 und bei sehr hochauflösenden Kameras nur einige bis einige Dutzend Kilometer. Ein Satellit kann über deinem Horizont stehen, ohne dich aufnehmen zu können.</p>
+<h2>Welcher Begriff beantwortet deine Frage?</h2>
+<ul>
+<li><b>„Ist er gerade über mir?“</b> Nutze Bodenspur und Subsatellitenpunkt.</li>
+<li><b>„Kann ich ihn sehen oder Kontakt aufnehmen?“</b> Nutze den Footprint mit Elevationsmaske oder eine Überflugvorhersage.</li>
+<li><b>„Fotografiert er mein Gebiet?“</b> Nutze die Schwadbreite und den Aufnahmeplan des Betreibers.</li>
+<li><b>„Wie oft überquert er meine Region?“</b> Nutze eine Regionsanalyse auf Basis der Bodenspur.</li>
+</ul>
+<h2>Auf der Karte von OrbitGrid</h2>
+<p>Tippe in OrbitGrid auf einen Satelliten, um seine Bodenspur zusammen mit Höhe, Geschwindigkeit und Bahnelementen einzublenden. Die Regions- und Rasteranalyse arbeitet mit dem Subsatellitenpunkt: Sie erfasst auf die Millisekunde genau, welcher Satellit welche Zelle deines gewählten Gebiets betritt und verlässt – eine präzise, spurbasierte Methode, um zu messen, wie oft eine Region überflogen wird.</p>""",
+    faq=[("Was ist die Bodenspur eines Satelliten?", "Der Weg auf der Erdoberfläche direkt unter dem Satelliten. Sie zeigt, wo er in jedem Moment senkrecht oben steht."),
+         ("Warum wandert die Bodenspur bei jedem Umlauf nach Westen?", "Die Erde dreht sich unter der Bahn nach Osten, während eines ISS-Umlaufs um etwa 23 Längengrade, also beginnt jede neue Spur weiter westlich."),
+         ("Wie groß ist der Footprint der ISS?", "Etwa 2.250 km Radius bis zum Horizont, oder etwa 1.400 km, wenn du mindestens 10° Höhenwinkel verlangst."),
+         ("Ist der Footprint das, was der Satellit sieht?", "Nein. Bildinstrumente sehen nur einen schmalen Streifen, oft 100–300 km breit oder weniger.")],
+    related=["satellite-coverage-heatmap", "leo-meo-geo", "satellite-pass-prediction", "landsat"],
+))
+
+PAGES.append(dict(
+    key="satellite-coverage-heatmap", kind="k2", lang="de", path="/de/ratgeber/satelliten-abdeckung-heatmap/",
+    title="Satelliten-Abdeckung als Heatmap: Überflüge nach Region & Raster",
+    desc="Satellitenüberflüge über Land, Provinz oder Gebiet per Raster auswerten: flächengleiche Zellen, Überflüge, einzelne Satelliten, Belegung und Lücken.",
+    h1="Abdeckungs-Heatmaps: Satellitenüberflüge über einer Region auswerten",
+    intro="Eine Live-Karte zeigt, wo Satelliten gerade sind. Eine Abdeckungs-Heatmap beantwortet eine andere Frage: Wie oft überqueren Satelliten über Stunden oder Tage jeden Teil einer Region, und wo sind die Lücken?",
+    facts=[],
+    shot="2_heatmap",
+    body="""<h2>Warum nach Regionen auswerten</h2>
+<p>Fragen wie „Wie viele Starlink-Satelliten haben heute diese Provinz überquert?“, „Wann wird dieses Gebiet am seltensten überflogen?“ oder „Deckt eine polare Konstellation den Norden besser ab als den Süden?“ lassen sich durch Zuschauen auf einer Karte nicht beantworten. Du musst das Gebiet in Stücke teilen, jeden Satelliten durch das Zeitfenster rechnen und festhalten, wann er über welchem Stück ist.</p>
+<h2>Schritt 1: die Region wählen</h2>
+<ul>
+<li><b>Ein Land</b>, für einen nationalen Überblick.</li>
+<li><b>Provinzen oder Bundesländer</b>, um Verwaltungseinheiten zu vergleichen. Die 81 Provinzen der Türkei sind ein typisches Beispiel.</li>
+<li><b>Ein gezeichnetes Gebiet</b>, für einen Hof, eine Stadt, eine Küste oder ein Testgelände.</li>
+</ul>
+<h2>Schritt 2: das Raster wählen</h2>
+<p>Es gibt zwei gängige Wege, eine Region in Zellen zu teilen:</p>
+<ul>
+<li><b>Flächengleiche Zellen</b> mit fester Größe in km. Jede Zelle deckt dieselbe Bodenfläche ab, die Zahlen sind also direkt vergleichbar. Einfache Breiten-/Längengitter haben diese Eigenschaft nicht, weil Längengrade zu den Polen hin schmaler werden.</li>
+<li><b>Zeilen × Spalten</b>: Das umschließende Rechteck wird in eine feste Anzahl Zellen geteilt. Das geht schnell und eignet sich für kleine oder regelmäßige Gebiete.</li>
+</ul>
+<p>Kleinere Zellen bringen mehr Details, aber mehr Rechenaufwand und über kurze Zeiträume unruhigere Ergebnisse; größere Zellen glätten das Bild.</p>
+<h2>Schritt 3: die Kennzahlen wählen</h2>
+<div class="table-scroll"><table>
+<tr><th>Kennzahl</th><th>Was sie dir sagt</th></tr>
+<tr><td>Überflüge</td><td>Wie oft irgendein Satellit die Zelle betreten hat</td></tr>
+<tr><td>Einzelne Satelliten</td><td>Wie viele verschiedene Satelliten sie überquert haben</td></tr>
+<tr><td>Belegte Zeit</td><td>Wie lange mindestens ein Satellit über der Zelle war</td></tr>
+<tr><td>Längste Lücke</td><td>Die längste Zeitspanne ohne Satellit darüber</td></tr>
+</table></div>
+<h2>Die Heatmap lesen</h2>
+<p>Die Muster folgen der Bahnmechanik. Satelliten verbringen mehr Zeit nahe der Breite, die ihrer Inklination entspricht, weil ihre Bodenspur dort umkehrt. Eine Starlink-Schale mit 53° erzeugt daher ein stärkeres Band um 50°–53° Breite als am Äquator, während nahezu polare Konstellationen wie Iridium und OneWeb zu den Polen hin dichter werden. In kurzen Zeitfenstern siehst du außerdem Streifen entlang einzelner Bodenspuren; über längere Zeiträume glätten sie sich, weil die Spuren mit jedem Umlauf nach Westen wandern.</p>
+<h2>Live vs. kumulativ</h2>
+<p>Eine <b>Live-Aktivitäts</b>-Heatmap zeigt, welche Zellen im aktuellen Moment einer Wiedergabe belegt sind – nützlich, um zu verstehen, wie eine Konstellation über ein Gebiet streicht. Eine <b>kumulative</b> Heatmap addiert alles über das ganze Zeitfenster, und genau das brauchst du für Vergleiche und Berichte.</p>
+<h2>Wie OrbitGrid das macht</h2>
+<p>Für die Rasteranalyse wurde diese App gebaut. Du wählst die Türkei, eine ihrer 81 Provinzen, ein anderes Land oder ein gezeichnetes Gebiet, entscheidest dich für flächengleiche km-Zellen oder ein Raster aus Zeilen × Spalten, und die App erfasst auf die Millisekunde genau, welcher Satellit welche Zelle betritt und verlässt. Sie zeigt Live- und kumulative Heatmaps für Überflüge, einzelne Satelliten oder Dauer mit Wiedergabe, dazu Ergebnisse pro Provinz, Abdeckungslücken sowie Konstellations- und Regionsvergleiche. Die Ergebnisse lassen sich als CSV, JSON, GeoJSON, GPX, PNG-Karte oder PDF-Bericht exportieren. Regions- und Rasterauswahl sowie Wiedergabe sind kostenlos; Analysen und Exporte brauchen das Pro-Abo.</p>
+<h2>Grenzen, die du kennen solltest</h2>
+<p>Diese Art der Analyse beruht darauf, dass der Subsatellitenpunkt eine Zelle kreuzt, berechnet mit SGP4 aus öffentlichen Bahnelementen. Das ist nicht dasselbe wie Funkabdeckung oder Aufnahmefähigkeit, die von Antennen, Elevationsmasken und Schwadbreiten abhängen, und bei langen Zeitfenstern nimmt die Genauigkeit ab, weil die Daten altern.</p>""",
+    faq=[("Was ist eine Satelliten-Abdeckungs-Heatmap?", "Eine Karte einer Region, die in Zellen geteilt und danach eingefärbt ist, wie oft oder wie lange Satelliten in einem Zeitfenster über jede Zelle geflogen sind."),
+         ("Warum flächengleiche Zellen?", "Damit jede Zelle dieselbe Bodenfläche abdeckt und sich die Zahlen fair vergleichen lassen – anders als bei Breiten-/Längengittern, deren Zellen zu den Polen hin schrumpfen."),
+         ("Warum sind manche Breiten stärker belegt als andere?", "Satelliten verweilen nahe der Breite, die ihrer Inklination entspricht, wo ihre Bodenspur umkehrt – diese Bänder bekommen mehr Überflüge."),
+         ("Heißt ein Überflug, dass der Satellit das Gebiet versorgen kann?", "Nicht unbedingt. Ein Überflug bedeutet, dass er darüber war; Versorgung oder Bildaufnahme hängen von Antennen, Höhenwinkelgrenzen und Sensoren ab.")],
+    related=["ground-track-vs-footprint", "starlink", "oneweb", "turksat-gokturk"],
+))
+
+PAGES.append(dict(
+    key="space-debris", kind="k2", lang="de", path="/de/ratgeber/weltraumschrott/",
+    title="Weltraumschrott: Wie viel Müll im Orbit ist & warum das zählt",
+    desc="Was Weltraumschrott ist, wie viele Objekte verfolgt werden, welche Kollisionen und Tests die meisten Trümmer erzeugten, das Kessler-Syndrom und Gegenmaßnahmen.",
+    h1="Weltraumschrott: die vollen Umlaufbahnen über uns",
+    intro="Neben aktiven Satelliten kreisen ausgediente Raumfahrzeuge, ausgebrannte Raketenstufen und Millionen Bruchstücke um die Erde. Das meiste ist zu klein, um es zu sehen, doch bei Bahngeschwindigkeit kann schon ein kleines Teil einen Satelliten zerstören.",
+    facts=[],
+    shot="1_live",
+    body="""<h2>Was als Weltraumschrott zählt</h2>
+<p>Weltraumschrott ist jedes von Menschen gemachte Objekt im Orbit, das keinen Zweck mehr erfüllt: ausgefallene Satelliten, Oberstufen von Raketen, bei Missionen abgeworfene Teile und Bruchstücke aus Explosionen und Kollisionen. Sogar Lacksplitter und Partikel von Feststoffmotoren gehören dazu.</p>
+<h2>Wie viel dort oben ist</h2>
+<p>Überwachungsnetze verfolgen Zehntausende Objekte, im niedrigen Orbit in der Regel solche ab etwa 5–10 cm. Nur ein kleiner Teil davon sind aktive Satelliten. Statistische Modelle der ESA schätzen weit mehr, die sich nicht einzeln verfolgen lassen:</p>
+<ul>
+<li><b>Zehntausende</b> Objekte größer als 10 cm.</li>
+<li><b>Rund eine Million</b> Teile zwischen 1 und 10 cm.</li>
+<li><b>Über hundert Millionen</b> Teile zwischen 1 mm und 1 cm.</li>
+</ul>
+<p>Das sind Modellschätzungen, die regelmäßig überarbeitet werden; der jährliche Space Environment Report der ESA nennt die aktuellen Zahlen.</p>
+<h2>Warum kleine Teile gefährlich sind</h2>
+<p>Im niedrigen Erdorbit bewegen sich Objekte mit etwa 7–8 km/s, und zwei Objekte können mit zusammen über 10 km/s aufeinandertreffen. Bei diesen Geschwindigkeiten trägt ein 1-cm-Bruchstück eine Energie vergleichbar mit einem kleinen Sprengsatz, und ein 10-cm-Objekt kann einen Satelliten zerlegen. Abschirmungen schützen bemannte Module vor den kleinsten Partikeln; größeren verfolgten Objekten muss ausgewichen werden.</p>
+<h2>Ereignisse mit den meisten Trümmern</h2>
+<div class="table-scroll"><table>
+<tr><th>Jahr</th><th>Ereignis</th></tr>
+<tr><td>2007</td><td>Ein chinesischer Antisatellitentest zerstörte den Wettersatelliten Fengyun-1C und erzeugte Tausende verfolgbare Bruchstücke.</td></tr>
+<tr><td>2009</td><td>Die erste unbeabsichtigte Kollision zweier intakter Satelliten: Iridium 33 und der ausgediente Kosmos 2251.</td></tr>
+<tr><td>2021</td><td>Ein russischer Antisatellitentest zerstörte Kosmos 1408; die ISS-Crew musste Schutz suchen.</td></tr>
+</table></div>
+<p>Auch Raketenstufen, die durch Treibstoffreste oder Batterien explodierten, waren über die Jahrzehnte eine große Quelle.</p>
+<h2>Kessler-Syndrom</h2>
+<p>1978 beschrieben die NASA-Wissenschaftler Donald Kessler und Burton Cour-Palais ein Szenario, in dem die Objektdichte so hoch wird, dass Kollisionen Bruchstücke erzeugen, die weitere Kollisionen auslösen – eine Kaskade, die manche Bahnen für Generationen gefährlich machen könnte. Ob und wo das bereits geschieht, ist umstritten, doch die Idee prägt die heutigen Regeln zur Schrottvermeidung.</p>
+<h2>Wie mit Schrott umgegangen wird</h2>
+<ol class="checks">
+<li><b>Verfolgung und Warnungen:</b> Betreiber erhalten Annäherungswarnungen und manövrieren ihre Satelliten, wenn das Kollisionsrisiko zu hoch ist. Die ISS fliegt von Zeit zu Zeit Ausweichmanöver, und große Konstellationen weichen sehr häufig autonom aus.</li>
+<li><b>Entsorgung am Lebensende:</b> Richtlinien forderten lange eine Entfernung innerhalb von 25 Jahren; die US-Behörde FCC verlangt inzwischen, dass von ihr lizenzierte LEO-Satelliten binnen fünf Jahren nach Missionsende aus der Bahn gebracht werden, und die ESA wirbt für einen „Zero Debris“-Ansatz.</li>
+<li><b>Passivierung:</b> Treibstoff ablassen und Batterien entladen, damit Stufen nicht explodieren.</li>
+<li><b>Niedrige Bahnen:</b> Unterhalb von etwa 500–600 km räumt der Luftwiderstand Objekte innerhalb von Jahren ab – ein Grund, warum Breitband-Konstellationen tief fliegen.</li>
+<li><b>Aktive Entfernung:</b> Missionen, die großen Schrott einfangen und aus der Bahn bringen, werden entwickelt und erprobt.</li>
+</ol>
+<h2>Schrott auf der Karte sehen</h2>
+<p>Öffentliche Kataloge wie CelesTrak enthalten neben aktiven Satelliten auch Gruppen von Trümmern und Raketenkörpern, und Tracker berechnen ihre Positionen genauso mit SGP4 wie bei aktiven Satelliten. OrbitGrid konzentriert sich auf aktive Gruppen wie Starlink, OneWeb, Iridium, GPS, die ISS, Wetter- und Erdbeobachtungssatelliten; dieselbe Bahnmechanik mit Bodenspuren und Überflugzeiten gilt aber auch für Schrott.</p>""",
+    faq=[("Wie viele Teile Weltraumschrott gibt es?", "Zehntausende werden verfolgt; Modelle der ESA schätzen rund eine Million Teile größer als 1 cm und über hundert Millionen größer als 1 mm."),
+         ("Kann Weltraumschrott auf Menschen fallen?", "Große Objekte überstehen manchmal den Wiedereintritt, doch der meiste Schrott verglüht, und das Risiko für einen einzelnen Menschen ist extrem gering."),
+         ("Was ist das Kessler-Syndrom?", "Eine Kaskade, in der Kollisionen Trümmer erzeugen, die weitere Kollisionen auslösen, wodurch manche Bahnen für lange Zeit unbrauchbar werden könnten."),
+         ("Weicht die ISS Schrott aus?", "Ja. Sie fliegt Ausweichmanöver, wenn die vorhergesagte Annäherung eines verfolgten Objekts zu nah ist.")],
+    related=["tle-and-sgp4", "leo-meo-geo", "iridium", "starlink"],
+))
+
+PAGES.append(dict(
+    key="best-satellite-tracker-apps", kind="k2", lang="de", path="/de/ratgeber/beste-satelliten-tracker-apps/",
+    title="Beste Satelliten Tracker App: So findest du die richtige",
+    desc="So wählst du eine Satelliten-Tracker-App: Webkarten, Himmelsansicht-Apps, Überflugrechner und Analyse-Tools nach Daten, Genauigkeit und Plattform.",
+    h1="So wählst du eine Satelliten-Tracker-App",
+    intro="Satelliten-Tracker reichen von einer einfachen Weltkarte im Browser bis zu professioneller Analysesoftware. Welcher am besten passt, hängt davon ab, ob du zum Himmel schauen, Satelliten auf einer Karte verfolgen oder die Abdeckung über einer Region auswerten willst.",
+    facts=[],
+    shot="4_dashboard",
+    body="""<h2>Vier Arten von Trackern</h2>
+<div class="table-scroll"><table>
+<tr><th>Typ</th><th>Am besten für</th><th>Typische Stärken</th><th>Typische Grenzen</th></tr>
+<tr><td>Webkarten</td><td>Kurzer Blick, wo ein Satellit ist</td><td>Keine Installation, jedes Gerät</td><td>Weniger Werkzeuge, abhängig von der Verbindung</td></tr>
+<tr><td>Himmelsansicht-Apps</td><td>Satelliten mit dem Auge finden</td><td>Handy an den Himmel halten, AR-Overlays, Benachrichtigungen</td><td>Fokus auf Sichtbarkeit, weniger auf Karten und Daten</td></tr>
+<tr><td>Überflugrechner</td><td>Beobachtungen oder Funkkontakte planen</td><td>Genaue Auf-/Höchst-/Untergangszeiten, Azimut, Höhenwinkel</td><td>Wenig Kontext über den Überflug hinaus</td></tr>
+<tr><td>Analyse-Tools</td><td>Abdeckung und Statistik über einer Region</td><td>Raster, Heatmaps, Vergleiche, Exporte</td><td>Mehr Einarbeitung, Profi-Funktionen oft kostenpflichtig</td></tr>
+</table></div>
+<p>Viele Apps mischen diese Typen – schau also darauf, was eine App am besten kann, nicht auf ihr Etikett.</p>
+<h2>Was du vor der Wahl prüfen solltest</h2>
+<ol class="checks">
+<li><b>Datenquelle und Datenalter.</b> Gute Tracker sagen, woher die Bahndaten kommen (CelesTrak oder Space-Track) und wie alt sie sind. Veraltete Daten verschlechtern still jede Vorhersage.</li>
+<li><b>Bahnmodell.</b> TLE-basierte Daten sollten mit SGP4 gerechnet werden. Tools, die ihre Genauigkeitsgrenzen nennen, sind ehrlich zu dir.</li>
+<li><b>Welche Satelliten enthalten sind.</b> Manche Apps zeigen nur helle, mit bloßem Auge sichtbare Objekte; andere ganze Konstellationen wie Starlink, OneWeb, Iridium und GPS.</li>
+<li><b>Beobachter-Vorhersagen.</b> Zum Beobachten willst du Richtung, Höhenwinkel und Entfernung für deinen genauen Standort, idealerweise mit berücksichtigter Sichtbarkeit (beleuchteter Satellit, dunkler Himmel).</li>
+<li><b>Zeitzonen.</b> Prüfe, ob Zeiten in UTC oder Ortszeit angegeben sind.</li>
+<li><b>Offline-Nutzung und Akku.</b> Tausende Satelliten darzustellen, kann ältere Handys stark fordern.</li>
+<li><b>Export.</b> Brauchst du Ergebnisse für einen Bericht, ein GIS oder eine Tabelle, achte auf CSV-, GeoJSON- oder PDF-Ausgabe.</li>
+<li><b>Plattform und Preis.</b> Prüfe, ob die App auf deinem Gerät läuft und was kostenlos bzw. kostenpflichtig ist.</li>
+<li><b>Datenschutz.</b> Ein Tracker braucht selten ein Konto; den Standort für Überflugvorhersagen kannst du oft von Hand eingeben.</li>
+</ol>
+<h2>Welcher Typ zu wem passt</h2>
+<ul>
+<li><b>Gelegenheits-Himmelsgucker</b>, die die ISS sehen wollen: eine Himmelsansicht-App oder ein Überflugrechner mit Benachrichtigungen.</li>
+<li><b>Astrofotografen</b>: genaue Überflugzeiten, Höhenwinkel und Richtung, dazu Helligkeitshinweise.</li>
+<li><b>Funkamateure</b>: Überflugvorhersagen inklusive Tagesüberflügen, mit Azimut und Höhenwinkel zum Ausrichten der Antenne.</li>
+<li><b>Schüler und Lehrkräfte</b>: eine Live-Karte mit Bahnelementen und Bodenspuren, um Bahnmechanik zu erklären.</li>
+<li><b>Analysten, Forschende und Planer</b>: Regions- und Rasteranalyse, Abdeckungslücken, Konstellationsvergleich und Exporte.</li>
+</ul>
+<h2>Wo unsere App hingehört</h2>
+<p>OrbitGrid: Satellite Tracker ist eine Android-App zwischen Live-Karte und Analyse-Tool. Kostenlos sind eine Live-Karte mit Tausenden Satelliten im niedrigen Erdorbit (Starlink, OneWeb, Iridium, GPS, die ISS, Wetter- und Erdbeobachtungssatelliten), in jedem Frame mit SGP4 neu berechnet, Satelliten-Details mit Bodenspur, Höhe, Geschwindigkeit, Bahnelementen und Datenalter, Regions- und Rasterauswahl sowie Wiedergabe. Das Pro-Abo (wöchentlich oder jährlich) ergänzt Überfluganalysen über Ländern, den 81 Provinzen der Türkei oder gezeichneten Gebieten, Heatmaps und Ergebnisse pro Provinz, Dashboard, Zeitleiste und Abdeckungslücken, Konstellations- und Regionsvergleich, Vorhersage sichtbarer Überflüge für einen Beobachter, gespeicherte Analysen und Exporte als CSV, JSON, GeoJSON, GPX, PNG und PDF. Die Daten stammen von CelesTrak, Quelle und Alter werden angezeigt, ein Konto ist nicht nötig, und die App ist auf Englisch und Türkisch verfügbar. Eine iPhone-Version gibt es nicht.</p>
+<h2>Ein praktischer Ansatz</h2>
+<p>Viele nutzen zwei Tools: eine Himmelsansicht- oder Überflug-App zum Beobachten und eine Karten- oder Analyse-App, um zu verstehen, was dort oben los ist. Was auch immer du wählst: Prüfe das Datenalter, bevor du einer Vorhersage vertraust.</p>""",
+    faq=[("Welcher Satelliten-Tracker ist am genauesten?", "Die Genauigkeit hängt vor allem davon ab, wie frisch die Bahndaten sind und ob SGP4 korrekt genutzt wird, nicht vom Aussehen der App. Bevorzuge Tools, die das Datenalter zeigen."),
+         ("Brauche ich eine kostenpflichtige App, um die ISS zu sehen?", "Nein. Eine kostenlose Überflugvorhersage für deinen Standort reicht. Kostenpflichtige Tools bieten zusätzlich Analysen, Benachrichtigungen oder Exporte."),
+         ("Gibt es OrbitGrid für das iPhone?", "Nein. OrbitGrid gibt es für Android bei Google Play. Die Ratgeber und der Orbit-Rechner auf dieser Website funktionieren auf jedem Gerät."),
+         ("Was ist ein Himmelsansicht-Tracker?", "Eine App, die mit den Sensoren deines Handys Satelliten vor dem echten Himmel zeigt, während du das Handy nach oben hältst.")],
+    related=["satellite-pass-prediction", "satellite-coverage-heatmap", "tle-and-sgp4", "see-satellites-tonight"],
 ))
